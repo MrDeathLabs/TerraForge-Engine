@@ -1,0 +1,315 @@
+# TERRAFORGE-ENGINE PROPRIETARY SOURCE-AVAILABLE LICENSE
+## TPEL — Version 1.0
+
+Copyright (c) 2026 TerraForge-Engine Contributors.
+All Rights Reserved.
+
+Project: TerraForge-Engine  
+Platform: Farming Simulator 25 (FS25) Ecosystem  
+License Type: Proprietary / Source-Available  
+License Version: 1.0
+
+---
+
+# 1. INTRODUCTION
+
+This License Agreement governs the access, viewing, downloading, use, modification, distribution, and other handling of TerraForge-Engine and its associated materials.
+
+TerraForge-Engine is a project developed for the Farming Simulator 25 (FS25) ecosystem.
+
+The project and its associated materials may include, but are not limited to:
+
+- Source code.
+- Software components.
+- Scripts and modules.
+- Configuration files.
+- Project architecture.
+- Documentation.
+- Development tools.
+- Original assets and resources.
+- Graphics and branding.
+- Project designs.
+- Supporting files.
+- Original technical implementations.
+- Future updates and extensions.
+
+By accessing, downloading, copying, or using any materials distributed under this License, you acknowledge that you have read and agree to comply with its applicable terms.
+
+If you do not agree with these terms, you must not use materials governed by this License.
+
+# 2. OWNERSHIP AND INTELLECTUAL PROPERTY
+
+All original materials contained within TerraForge-Engine remain the property of their respective copyright holders.
+
+No ownership, intellectual property rights, trademark rights, or other proprietary rights are transferred to users through access to the repository.
+
+Unless explicitly stated otherwise:
+
+- The original source code remains protected by copyright.
+- Original documentation remains protected by copyright.
+- Project branding and identity remain protected by applicable intellectual property laws.
+- Original graphics and assets remain protected by their respective rights.
+- Project architecture and original implementations remain subject to applicable legal protections.
+
+Public availability does not mean public ownership.
+
+Making TerraForge-Engine available on GitHub does not grant unrestricted permission to copy, redistribute, sell, sublicense, or commercially exploit it.
+
+# 3. LIMITED PERMISSION TO ACCESS
+
+Subject to compliance with this License, users are granted a limited, personal, non-exclusive, non-transferable, revocable permission to:
+
+1. View publicly available project files.
+2. Read the source code for educational purposes.
+3. Review the project's documentation.
+4. Download authorized releases for personal evaluation.
+5. Report bugs and technical issues.
+6. Submit suggestions and feedback.
+7. Participate in authorized community discussions.
+
+These permissions do not constitute a transfer of ownership.
+
+No additional rights are granted by implication, estoppel, or otherwise.
+
+# 4. PROHIBITED ACTIVITIES
+
+Unless prior written authorization has been obtained from the applicable rights holder, users may not:
+
+## 4.1 Unauthorized Redistribution
+
+- Redistribute complete copies of TerraForge-Engine.
+- Upload unauthorized copies to other repositories.
+- Publish unauthorized mirrors or repackaged versions.
+- Distribute modified versions outside authorized channels.
+- Include proprietary project materials in unrelated releases.
+- Share restricted project files through third-party distribution services.
+
+## 4.2 Unauthorized Commercial Use
+
+- Sell TerraForge-Engine or unauthorized copies.
+- Charge money for access to proprietary project materials.
+- Offer unauthorized paid downloads.
+- Bundle proprietary project materials into commercial products.
+- Use project materials in paid services without permission.
+- Claim commercial distribution rights that have not been granted.
+
+## 4.3 Rebranding and Misrepresentation
+
+- Rename the original project and claim it as independently created.
+- Remove or alter copyright notices.
+- Misrepresent the original authorship of project materials.
+- Impersonate the official TerraForge-Engine project.
+- Create misleading websites or repositories claiming official status.
+- Use official project branding to imply endorsement or authorization.
+
+## 4.4 Unauthorized Copying
+
+- Copy substantial portions of proprietary source code for unauthorized distribution.
+- Reproduce original project documentation without permission.
+- Duplicate proprietary assets and distribute them as independent creations.
+- Extract and republish protected materials in violation of applicable law.
+- Circumvent access restrictions or technical protections where prohibited by law.
+
+## 4.5 Unauthorized Derivative Distribution
+
+Creating, distributing, publishing, or commercially exploiting derivative works based on protected TerraForge-Engine materials requires permission where such permission is required by applicable copyright law and this License.
+
+Nothing in this section restricts rights that cannot legally be restricted.
+
+# 5. SOURCE CODE PROTECTION
+
+The availability of source code does not place that source code into the public domain.
+
+Users may inspect publicly available source code under the limited permissions provided in this License.
+
+However, unauthorized publication, redistribution, commercial exploitation, or creation and distribution of derivative copies is prohibited to the extent permitted by applicable law.
+
+The following are specifically protected where eligible for protection:
+
+- Original code implementations.
+- Original software architecture.
+- Original scripts and modules.
+- Original documentation.
+- Original project resources.
+- Original creative assets.
+
+# 6. MODIFICATIONS AND DERIVATIVE WORKS
+
+Users may not assume that access to the source code grants unrestricted modification or redistribution rights.
+
+Any proposed modification intended for public distribution must receive prior written authorization where required by this License and applicable law.
+
+Approved modifications may be subject to additional conditions.
+
+Contributors retain rights to their independently created contributions unless a separate written agreement provides otherwise.
+
+Submitting a contribution does not automatically transfer ownership of that contribution to the project maintainers.
+
+Contributors must have the legal right to submit all materials they contribute.
+
+# 7. CONTRIBUTOR RIGHTS AND RESPONSIBILITIES
+
+Contributors are responsible for ensuring that submitted materials:
+
+1. Are their original work or properly authorized.
+2. Do not violate third-party intellectual property rights.
+3. Do not contain stolen or improperly obtained materials.
+4. Do not contain malicious software or intentionally harmful code.
+5. Include appropriate attribution where required.
+
+A separate Contributor License Agreement may be introduced to clarify contribution ownership and licensing permissions.
+
+# 8. THIRD-PARTY SOFTWARE AND MATERIALS
+
+TerraForge-Engine may include or interact with third-party software, libraries, dependencies, tools, or assets.
+
+Such materials may be governed by separate licenses.
+
+This License does not override or replace third-party license obligations.
+
+Users must respect the applicable terms of all third-party materials.
+
+Third-party trademarks, copyrights, and other intellectual property remain the property of their respective owners.
+
+# 9. PROJECT BRANDING AND IDENTITY
+
+The TerraForge-Engine name, project identity, original logos, and associated branding may be protected by applicable intellectual property laws.
+
+Without appropriate authorization, users may not:
+
+- Present unofficial versions as official releases.
+- Misrepresent their relationship with the project.
+- Use project branding to deceive users.
+- Claim to represent the official development team.
+- Suggest an endorsement that has not been granted.
+
+Independent discussion, commentary, reviews, and truthful references to the project are not prohibited by this section.
+
+# 10. SECURITY AND REPOSITORY INTEGRITY
+
+Users must not intentionally:
+
+- Introduce malicious code into the project.
+- Attempt unauthorized access to private project resources.
+- Disrupt repository operations.
+- Submit deliberately harmful contributions.
+- Distribute compromised copies while claiming they are official releases.
+- Attempt to impersonate project maintainers.
+
+Security vulnerabilities should be reported responsibly through the project's designated reporting channels.
+
+# 11. FARMING SIMULATOR 25 DISCLAIMER
+
+TerraForge-Engine is an independent project.
+
+TerraForge-Engine is not owned, operated, sponsored, endorsed, or officially maintained by GIANTS Software GmbH unless explicitly stated through an official agreement.
+
+Farming Simulator 25 and associated trademarks remain the property of their respective owners.
+
+This License does not grant permission to use third-party trademarks, copyrighted game assets, or proprietary game materials beyond rights independently granted by their respective owners.
+
+# 12. DISCLAIMER OF WARRANTIES
+
+TerraForge-Engine is provided "AS IS" and "AS AVAILABLE", without warranties of any kind, express or implied, to the maximum extent permitted by applicable law.
+
+The copyright holders do not guarantee:
+
+- Uninterrupted operation.
+- Error-free functionality.
+- Compatibility with every system.
+- Compatibility with every game update.
+- Absence of defects.
+- Fitness for a particular purpose.
+
+Users assume responsibility for their use of the project to the extent permitted by applicable law.
+
+# 13. LIMITATION OF LIABILITY
+
+To the maximum extent permitted by applicable law, the copyright holders and contributors shall not be liable for indirect, incidental, special, consequential, or punitive damages arising from the use or inability to use the project.
+
+Nothing in this License excludes liability that cannot legally be excluded.
+
+# 14. TERMINATION OF PERMISSIONS
+
+Permissions granted under this License may terminate automatically upon a material violation of its terms.
+
+Following termination, the affected user must cease activities that are no longer authorized.
+
+Where legally required, the applicable rights holder may provide notice and an opportunity to remedy a violation.
+
+Termination does not eliminate obligations or liabilities that arose before termination.
+
+# 15. ENFORCEMENT AND LEGAL REMEDIES
+
+The applicable copyright holders reserve their rights under relevant intellectual property laws.
+
+Where legally justified, potential remedies may include:
+
+- Requests to remove unauthorized copies.
+- Copyright infringement notices.
+- Platform reporting procedures.
+- Requests to stop unauthorized distribution.
+- Legal claims for infringement.
+- Other remedies available under applicable law.
+
+Nothing in this section guarantees that a particular remedy will be available or successful.
+
+# 16. LICENSE MODIFICATIONS
+
+The project maintainers may publish revised versions of this License.
+
+Each version should identify its version number and effective date.
+
+Unless explicitly agreed otherwise, updated terms do not automatically rewrite the licensing terms applicable to previously authorized uses.
+
+# 17. SEVERABILITY
+
+If any provision of this License is determined to be invalid or unenforceable, the remaining provisions shall remain in effect to the extent permitted by applicable law.
+
+# 18. NO IMPLIED WAIVER
+
+Failure to enforce a provision of this License does not constitute a permanent waiver of that provision.
+
+Any waiver must be made by an appropriately authorized rights holder.
+
+# 19. GOVERNING LAW AND JURISDICTION
+
+The governing law and jurisdiction applicable to this License shall be established by the applicable copyright holder in a separate legally reviewed provision.
+
+Nothing in this License removes mandatory legal protections or rights available under applicable law.
+
+# 20. CONTACT AND PERMISSIONS
+
+Requests concerning:
+
+- Commercial licensing.
+- Redistribution authorization.
+- Modification permissions.
+- Partnership opportunities.
+- Copyright concerns.
+- Intellectual property questions.
+
+Should be directed to the official TerraForge-Engine project maintainers through the project's official GitHub repository.
+
+Unauthorized permission claims should not be treated as official authorization.
+
+# 21. FINAL AGREEMENT
+
+This License describes the permissions and restrictions applicable to TerraForge-Engine materials covered by it.
+
+Access to publicly available materials does not grant ownership of those materials.
+
+All rights not expressly granted remain reserved by their respective rights holders.
+
+---
+
+# TERRAFORGE-ENGINE
+
+Build together. Farm together. Grow together.
+
+Copyright (c) 2026 TerraForge-Engine Contributors.
+
+ALL RIGHTS RESERVED.
+
+TPEL — TerraForge-Engine Proprietary Source-Available License  
+Version 1.0
